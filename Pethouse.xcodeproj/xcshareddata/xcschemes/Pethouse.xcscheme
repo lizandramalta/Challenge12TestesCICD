@@ -41,6 +41,17 @@
                ReferencedContainer = "container:Pethouse.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "CEEA38CF2F5F10A300E9F8FA"
+               BuildableName = "SwiftDataTets.xctest"
+               BlueprintName = "SwiftDataTets"
+               ReferencedContainer = "container:Pethouse.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction
